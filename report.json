@@ -1,0 +1,389 @@
+{
+  "rows": [
+    {
+      "month": "2025-09",
+      "petrol": 970.587966,
+      "urban_bus": 1049.171367,
+      "intercity_bus": 8045.586547,
+      "food_cpi": 127.33,
+      "petrol_mom_pct": null,
+      "urban_bus_mom_pct": null,
+      "intercity_bus_mom_pct": null,
+      "food_cpi_mom_pct": null
+    },
+    {
+      "month": "2025-10",
+      "petrol": 1052.311547,
+      "urban_bus": 1058.637714,
+      "intercity_bus": 8170.210278,
+      "food_cpi": 126.86,
+      "petrol_mom_pct": 8.42001,
+      "urban_bus_mom_pct": 0.90227,
+      "intercity_bus_mom_pct": 1.54897,
+      "food_cpi_mom_pct": -0.36912
+    },
+    {
+      "month": "2025-11",
+      "petrol": 1061.350017,
+      "urban_bus": 1095.055871,
+      "intercity_bus": 8275.25829,
+      "food_cpi": 128.29,
+      "petrol_mom_pct": 0.85892,
+      "urban_bus_mom_pct": 3.4401,
+      "intercity_bus_mom_pct": 1.28574,
+      "food_cpi_mom_pct": 1.12723
+    },
+    {
+      "month": "2025-12",
+      "petrol": 1048.627138,
+      "urban_bus": 1229.775424,
+      "intercity_bus": 8676.055686,
+      "food_cpi": 127.83,
+      "petrol_mom_pct": -1.19874,
+      "urban_bus_mom_pct": 12.30253,
+      "intercity_bus_mom_pct": 4.84332,
+      "food_cpi_mom_pct": -0.35856
+    },
+    {
+      "month": "2026-01",
+      "petrol": 1034.755845,
+      "urban_bus": 1186.977464,
+      "intercity_bus": 8504.394683,
+      "food_cpi": 120.14,
+      "petrol_mom_pct": -1.32281,
+      "urban_bus_mom_pct": -3.48014,
+      "intercity_bus_mom_pct": -1.97856,
+      "food_cpi_mom_pct": -6.0158
+    },
+    {
+      "month": "2026-02",
+      "petrol": 1051.472246,
+      "urban_bus": 1195.750296,
+      "intercity_bus": 8108.807295,
+      "food_cpi": 125.77,
+      "petrol_mom_pct": 1.61549,
+      "urban_bus_mom_pct": 0.73909,
+      "intercity_bus_mom_pct": -4.65156,
+      "food_cpi_mom_pct": 4.6862
+    },
+    {
+      "month": "2026-03",
+      "petrol": 1288.542101,
+      "urban_bus": 1373.48859,
+      "intercity_bus": 9564.11518,
+      "food_cpi": 131.017005,
+      "petrol_mom_pct": 22.54647,
+      "urban_bus_mom_pct": 14.86416,
+      "intercity_bus_mom_pct": 17.94725,
+      "food_cpi_mom_pct": 4.17191
+    },
+    {
+      "month": "2026-04",
+      "petrol": 1532.926217,
+      "urban_bus": 1397.271275,
+      "intercity_bus": 9607.408056,
+      "food_cpi": 135.77,
+      "petrol_mom_pct": 18.96594,
+      "urban_bus_mom_pct": 1.73155,
+      "intercity_bus_mom_pct": 0.45266,
+      "food_cpi_mom_pct": 3.62777
+    },
+    {
+      "month": "2026-05",
+      "petrol": 1596.245819,
+      "urban_bus": 1431.250389,
+      "intercity_bus": 9699.551256,
+      "food_cpi": 139.809861,
+      "petrol_mom_pct": 4.13064,
+      "urban_bus_mom_pct": 2.43182,
+      "intercity_bus_mom_pct": 0.95908,
+      "food_cpi_mom_pct": 2.97552
+    }
+  ],
+  "pearson_mom_descriptive_n": 8,
+  "pearson_petrol_vs": {
+    "urban_bus": 0.3908,
+    "intercity_bus": 0.6424,
+    "food_cpi": 0.5372
+  },
+  "sources": [
+    {
+      "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/157/download/1314",
+      "sha256": "57012577068574f6c5eeed5998d7fb2ce7270b360a85a64796871a6cff2cfae2",
+      "archive": 1314,
+      "workbooks": [
+        "PMS_OCT_2025.xlsx"
+      ]
+    },
+    {
+      "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/157/download/1328",
+      "sha256": "33712f7d50de4d4a59119491475dfa9a00c76a04462242ceea28cb2e9c649b85",
+      "archive": 1328,
+      "workbooks": [
+        "Fuel_NOV_2025.xlsx"
+      ]
+    },
+    {
+      "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/157/download/1345",
+      "sha256": "47dc9822a6b09dff4b5a0ff1542a352cf29ef9348cfd12bc15090d735b98df15",
+      "archive": 1345,
+      "workbooks": [
+        "PMS_DECEMBER_2025.xlsx"
+      ]
+    },
+    {
+      "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/157/download/1358",
+      "sha256": "4059a58d140475fec5ce1b98595ab715c2558bf69cea402894665df5200d83bd",
+      "archive": 1358,
+      "workbooks": [
+        "PMS_JANUARY_2025.xlsx"
+      ]
+    },
+    {
+      "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/157/download/1374",
+      "sha256": "e09b78474f1c08c9b2e23734edb51f1beea15ea7f938fc8c600282329547c9b7",
+      "archive": 1374,
+      "workbooks": [
+        "PMS_FEBRUARY_ 2026.xlsx"
+      ]
+    },
+    {
+      "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/157/download/1398",
+      "sha256": "ad1f2b8b72fd202f584e6b2ee71c3ad77ecbf407c5ce641edd1a44b8be5cdb09",
+      "archive": 1398,
+      "workbooks": [
+        "PMS_March_ 2026.xlsx"
+      ]
+    },
+    {
+      "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/157/download/1410",
+      "sha256": "b1baa24297fb0d61a91db457cde8be718600fdbb2e29e9b29222b3f71e3d050a",
+      "archive": 1410,
+      "workbooks": [
+        "Fuel APRIL 2026.xlsx"
+      ]
+    },
+    {
+      "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/157/download/1424",
+      "sha256": "b792493b6fb8c3ca0ce6c72e1994ffcc79e66db10896dc60e06aef78bb3cbc2e",
+      "archive": 1424,
+      "workbooks": [
+        "Fuel_MAY_2026.xlsx"
+      ]
+    },
+    {
+      "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/161/download/1330",
+      "sha256": "85ee19c6691a1cb22cc5edc2c5d895fd432b052e72e030e94f348d312263fd20",
+      "archive": 1330,
+      "workbooks": [
+        "TRANSPORT_COST_Watch_OCT_2025.xlsx"
+      ]
+    },
+    {
+      "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/161/download/1344",
+      "sha256": "c3d03df77bb01efdbd960765b8fa2d755b26993e012597b321ff4240564bf1ac",
+      "archive": 1344,
+      "workbooks": [
+        "TRANSPORT COST Watch NOV_2025_.xlsx",
+        "TRANSPORT COST Watch DEC_2025_.xlsx"
+      ]
+    },
+    {
+      "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/161/download/1377",
+      "sha256": "27471c78d50cbea46ef13b9b070e969b3c80b468079b7438cfeb0b8ec0e1bcc5",
+      "archive": 1377,
+      "workbooks": [
+        "TRANSPORT_COST_Watch_JAN_2026.xlsx"
+      ]
+    },
+    {
+      "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/161/download/1378",
+      "sha256": "640ba2d5eb66b1a6d458d61da487084946c96a4f4291702852a841a9893f362a",
+      "archive": 1378,
+      "workbooks": [
+        "TRANSPORT_COST_Watch_FEB_2026.xlsx"
+      ]
+    },
+    {
+      "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/161/download/1403",
+      "sha256": "f1b6fc612a2c86bc105fdbf95f99ccd49597a1af954f9a7dae3c104c491ecbb8",
+      "archive": 1403,
+      "workbooks": [
+        "TRANSPORT COST Watch MAR_2026_.xlsx"
+      ]
+    },
+    {
+      "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/161/download/1414",
+      "sha256": "6488b77a24d8a04deeeda1b4c39fa2d1e40603cc6d9f5f391b60f283903f56f8",
+      "archive": 1414,
+      "workbooks": [
+        "TRANSPORT COST Watch APR_2026_ (1).xlsx"
+      ]
+    },
+    {
+      "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/161/download/1429",
+      "sha256": "ac7b79e6a52519cd6d8ad04f28f89553b4bae657b4a0906338749de10bd2abc6",
+      "archive": 1429,
+      "workbooks": [
+        "TRANSPORT COST Watch MAY_2026_.xlsx"
+      ]
+    },
+    {
+      "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/154/download/1441",
+      "sha256": "7f0386edaf151d17785895f0f582e1b2fd8992fb03f8b7d2383afa587f375ec7",
+      "archive": 1441,
+      "workbooks": [
+        "cpi_1New_October2026.xlsx"
+      ]
+    }
+  ],
+  "source_ids_by_month": {
+    "2025-09": {
+      "petrol": [
+        1314
+      ],
+      "urban_bus": [
+        1330
+      ],
+      "intercity_bus": [
+        1330
+      ],
+      "food_cpi": [
+        1441
+      ]
+    },
+    "2025-10": {
+      "petrol": [
+        1314,
+        1328
+      ],
+      "urban_bus": [
+        1330,
+        1344
+      ],
+      "intercity_bus": [
+        1330,
+        1344
+      ],
+      "food_cpi": [
+        1441
+      ]
+    },
+    "2025-11": {
+      "petrol": [
+        1328,
+        1345
+      ],
+      "urban_bus": [
+        1344,
+        1344
+      ],
+      "intercity_bus": [
+        1344,
+        1344
+      ],
+      "food_cpi": [
+        1441
+      ]
+    },
+    "2025-12": {
+      "petrol": [
+        1345,
+        1358
+      ],
+      "urban_bus": [
+        1344,
+        1377
+      ],
+      "intercity_bus": [
+        1344,
+        1377
+      ],
+      "food_cpi": [
+        1441
+      ]
+    },
+    "2026-01": {
+      "petrol": [
+        1358,
+        1374
+      ],
+      "urban_bus": [
+        1377,
+        1378
+      ],
+      "intercity_bus": [
+        1377,
+        1378
+      ],
+      "food_cpi": [
+        1441
+      ]
+    },
+    "2026-02": {
+      "petrol": [
+        1374,
+        1398
+      ],
+      "urban_bus": [
+        1378,
+        1403
+      ],
+      "intercity_bus": [
+        1378,
+        1403
+      ],
+      "food_cpi": [
+        1441
+      ]
+    },
+    "2026-03": {
+      "petrol": [
+        1398,
+        1410
+      ],
+      "urban_bus": [
+        1403,
+        1414
+      ],
+      "intercity_bus": [
+        1403,
+        1414
+      ],
+      "food_cpi": [
+        1441
+      ]
+    },
+    "2026-04": {
+      "petrol": [
+        1410,
+        1424
+      ],
+      "urban_bus": [
+        1414,
+        1429
+      ],
+      "intercity_bus": [
+        1414,
+        1429
+      ],
+      "food_cpi": [
+        1441
+      ]
+    },
+    "2026-05": {
+      "petrol": [
+        1424
+      ],
+      "urban_bus": [
+        1429
+      ],
+      "intercity_bus": [
+        1429
+      ],
+      "food_cpi": [
+        1441
+      ]
+    }
+  }
+}
